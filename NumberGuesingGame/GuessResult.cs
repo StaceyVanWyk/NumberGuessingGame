@@ -4,14 +4,9 @@ using System.Text;
 
 namespace NumberGuesingGame
 {
-    internal enum GuessResult
+    internal class GuessResult
     {
-        ToHigh,
-        ToLow,
-        Correct,
-        OutOfLimits
 
-
+            
     }
-
 }
